@@ -45,7 +45,7 @@
   const cue = $('.cue');
   const ring = $('.ring');
   const VIDEO_URL = 'assets/hero-scrub.mp4';
-  const VIDEO_BYTES = 3407968;
+  const VIDEO_BYTES = 2547226;
   const POSTER = 'assets/hero-poster.jpg';
 
   // split headlines into words (screen readers get the whole sentence)

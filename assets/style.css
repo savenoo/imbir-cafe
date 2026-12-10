@@ -502,3 +502,8 @@ body{background:var(--canvas);color:var(--text-primary)}
 .band::before{background:radial-gradient(ellipse 95% 75% at 50% 45%,rgba(243,235,221,.85) 0%,rgba(243,235,221,.55) 50%,rgba(243,235,221,0) 80%)!important}
 .hero.static .static-copy::before{background:radial-gradient(ellipse 95% 75% at 50% 45%,rgba(243,235,221,.85) 0%,rgba(243,235,221,.55) 50%,rgba(243,235,221,0) 80%)}
 .nav:not(.solid) .nav-a{text-shadow:none}
+/* no shadow band behind the top menu */
+.nav,.nav:not(.solid){background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important}
+.nav.solid{background:rgba(243,235,221,.96)!important}
+.nav-a{text-shadow:none!important}
+.scrim{background:none!important}
